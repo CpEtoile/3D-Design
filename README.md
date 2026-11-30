@@ -132,3 +132,6 @@ python3 -m pytest -q tests/test_show_stl.py
 ## Specification
 
 Feature requirements and acceptance criteria are in `spec/stl-html-viewer.md`.
+
+
+## to verify if it will be the same as https://openscad.org/
