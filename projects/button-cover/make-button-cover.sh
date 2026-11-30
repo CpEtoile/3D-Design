@@ -1,4 +1,4 @@
-python src/generate_rectangle_from.py --output part1_1.stl --outer-left 42 --outer-right 38 --outer-length 60 --inner-width 62 --inner-length 55 --height 2
+python src/generate_rectangle_from.py --output part1_1.stl --outer-left 40 --outer-right 38 --outer-length 60 --inner-width 62 --inner-length 55 --height 2
 python src/generate_rectangle_from.py --output part1_2.stl --outer-width 65 --outer-length 58 --inner-width 62 --inner-length 55 --height 20
 python src/merge_stl.py --base part1_1.stl --attach part1_2.stl --output part1.stl --axis z --overlap 2
 
